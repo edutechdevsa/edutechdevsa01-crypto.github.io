@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>منصة التوثيق الذكي</title>
+
+  <!-- خطوط + Tailwind -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- تنسيقات إضافية -->
+  <style>
+    body { font-family: 'Tajawal', sans-serif; }
+
+    /* تأثير ظهور تدريجي */
+    .fade-in { 
+      animation: fade 1.2s ease-in-out forwards; 
+      opacity: 0; 
+    }
+    @keyframes fade { 
+      to { opacity: 1; } 
+    }
+
+    /* تأثير صعود */
+    .slide-up { 
+      animation: slideUp 1s ease forwards; 
+      opacity: 0; 
+      transform: translateY(20px); 
+    }
+    @keyframes slideUp { 
+      to { opacity: 1; transform: translateY(0); } 
+    }
+
+    /* تدرج اللون الذهبي */
+    .hero-bg { 
+      background: linear-gradient(135deg,#cda34b,#b8872f); 
+    }
+  </style>
+</head>
+
+
+<body class="bg-black text-white">
+
+  <!-- شريط أعلى الصفحة -->
+  <div class="w-full text-center py-2 text-black font-semibold hero-bg">
+    ✨ جديد! منصة التوثيق الذكي — أسرع نظام توثيق يخدم المدارس في المملكة
+  </div>
+
+
+  <!-- قسم الهيرو + العنوان + الشعار -->
+  <section class="flex flex-col items-center text-center py-16 px-6 fade-in">
+
+    <!-- الشعار + العنوان -->
+    <div class="flex items-center gap-3 mb-4">
+
+      <!-- الشعار المصغّر -->
+      <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"
+           style="width:55px;height:55px;">
+        <defs>
+          <linearGradient id="g1" x1="0" x2="1" y1="0" y2="1">
+            <stop offset="0" stop-color="#d6ad4b"/>
+            <stop offset="1" stop-color="#b8872f"/>
+          </linearGradient>
+        </defs>
+
+        <rect x="6" y="6" width="108" height="108" rx="18" fill="url(#g1)"/>
+        <rect x="6" y="6" width="108" height="108" rx="18" fill="black" opacity="0.06"/>
+        <rect x="32" y="32" width="56" height="56" rx="10" fill="#0a0a0a"/>
+
+        <g fill="url(#g1)">
+          <rect x="40" y="40" width="12" height="12" rx="2"/>
+          <rect x="68" y="40" width="12" height="12" rx="2"/>
+          <rect x="40" y="68" width="12" height="12" rx="2"/>
+          <rect x="68" y="68" width="12" height="12" rx="2"/>
+        </g>
+      </svg>
+
+      <!-- عنوان المنصة -->
+      <h1 class="text-4xl font-extrabold text-[#cda34b]">
+        منصة التوثيق الذكي
+      </h1>
+    </div>
+
+    <!-- وصف -->
+    <p class="text-gray-300 text-lg max-w-2xl">
+      كل عمليات التوثيق المدرسي في منصة واحدة : توثيق الغياب اليومي ، والبرامج
+      وحصص النشاط ، وشهادات الشكر ، والمستندات المولدة تلقائياً.
+    </p>
+
+  </section>
+
+
+
+  <!-- قسم المميزات -->
+  <section class="px-6 py-10 max-w-3xl mx-auto grid sm:grid-cols-3 gap-4 slide-up">
+
+    <!-- بطاقة ميزة -->
+    <div class="bg-[#111] rounded-3xl p-6 border border-white/10 text-center">
+      <div class="text-4xl mb-3">⚡</div>
+      <h3 class="font-bold text-xl text-[#cda34b]">سرعة فورية</h3>
+      <p class="text-gray-400 text-sm mt-2">توثيق برنامج أو غياب أو نشاط في أقل من دقيقة.</p>
+    </div>
+
+    <!-- بطاقة -->
+    <div class="bg-[#111] rounded-3xl p-6 border border-white/10 text-center">
+      <div class="text-4xl mb-3">📄</div>
+      <h3 class="font-bold text-xl text-[#cda34b]">مستندات تلقائية</h3>
+      <p class="text-gray-400 text-sm mt-2">إصدار ملفات PDF تلقائياً وبثواني.</p>
+    </div>
+
+    <!-- بطاقة -->
+    <div class="bg-[#111] rounded-3xl p-6 border border-white/10 text-center">
+      <div class="text-4xl mb-3">🛠️</div>
+      <h3 class="font-bold text-xl text-[#cda34b]">دعم فني</h3>
+      <p class="text-gray-400 text-sm mt-2">إنشاء وتعديل النماذج لتتوافق مع المدرسة .</p>
+    </div>
+
+  </section>
+
+
+
+  <!-- الروابط الرئيسية -->
+  <section class="px-6 py-14 max-w-3xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-6 slide-up">
+
+    <!-- بطاقة رابط -->
+    <a href="https://drive.google.com/file/d/1kkD28OObDZcZpmL78aIwkL5cyQFhhJVi/view?usp=drive_link"
+       class="rounded-3xl p-5 bg-[#111] border border-white/10 flex justify-between items-center hover:scale-105 transition-transform">
+      <div class="flex items-center gap-3 text-lg font-semibold">
+        <span class="text-2xl">📝</span> توثيق بطاقة مجالات النشاط في حصص النشاط ( للمعلم ورائد النشاط )
+      </div>
+      <div class="text-gray-400 text-xl">❮</div>
+    </a>
+
+    <!-- بطاقة رابط -->
+    <a href="https://drive.google.com/file/d/1q9jJB3Tc3JSAtEtxSHQMSvbbJw13QfCA/view?usp=drive_link"
+       class="rounded-3xl p-5 bg-[#111] border border-white/10 flex justify-between items-center hover:scale-105 transition-transform">
+      <div class="flex items-center gap-3 text-lg font-semibold">
+        <span class="text-2xl">📝</span> توثيق تقرير برنامج / نشاط عام (لجميع منسوبي التعليم )
+      </div>
+      <div class="text-gray-400 text-xl">❮</div>
+    </a>
+
+    <!-- بطاقة رابط -->
+    <a href="https://drive.google.com/file/d/1E10gJhbRpVLcT8A_DGTLHnrCXkyPCrHA/view?usp=drive_link"
+       class="rounded-3xl p-5 bg-[#111] border border-white/10 flex justify-between items-center hover:scale-105 transition-transform">
+      <div class="flex items-center gap-3 text-lg font-semibold">
+        <span class="text-2xl">📘</span> توثيق الغياب اليومي للطلاب خلال دقيقة ( يخدم الإداريين والإداريات )
+      </div>
+      <div class="text-gray-400 text-xl">❮</div>
+    </a>
+
+    <!-- بطاقة رابط -->
+    <a href="https://drive.google.com/file/d/1kLCBZbcR9HIfdS6ScObktuv_-NckOJnF/view?usp=sharing"
+       class="rounded-3xl p-5 bg-[#111] border border-white/10 flex justify-between items-center hover:scale-105 transition-transform">
+      <div class="flex items-center gap-3 text-lg font-semibold">
+        <span class="text-2xl">🎖️</span> توثيق شهادات الشكر ( لجميع منسوبي التعليم ) 
+      </div>
+      <div class="text-gray-400 text-xl">❮</div>
+    </a>
+
+    <!-- بطاقة رابط (صف كامل) -->
+    <a href="https://drive.google.com/file/d/1rwFn_ur2OcD3Ot6H_shXxazkubkdaiGz/view?usp=drive_link"
+       class="sm:col-span-2 rounded-3xl p-5 bg-[#111] border border-white/10 flex justify-between items-center hover:scale-105 transition-transform">
+      <div class="flex items-center gap-3 text-lg font-semibold">
+        <span class="text-2xl">📁</span> أسعار المنتجات
+      </div>
+      <div class="text-gray-400 text-xl">❮</div>
+    </a>
+
+  </section>
+
+
+
+  <!-- زر واتساب -->
+  <a href="https://wa.me/966537131170"
+     class="fixed bottom-6 left-6 rounded-full text-black font-bold px-6 py-3 shadow-lg hero-bg">
+     💬 تواصل واتساب
+  </a>
+
+
+
+  <!-- فوتر -->
+  <footer class="text-center py-6 text-gray-400 text-sm border-t border-white/10 mt-10">
+    © 2025 منصة التوثيق الذكي — جميع الحقوق محفوظة
+  </footer>
+
+</body>
+</html>
